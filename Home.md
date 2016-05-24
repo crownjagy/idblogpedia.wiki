@@ -8,4 +8,4 @@ Download juga VM AGC, dengan lisensi pakai GRATIS. Hanya untuk 5 orang.
 
 
 #info lanjut
-baca: [IDBLOGPEDIA](http://www.idblogpedia.com)
+Powered: [IDBLOGPEDIA](http://www.idblogpedia.com) - [IDBLOGWEB](http://www.idblogweb.com) 
