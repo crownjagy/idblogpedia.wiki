@@ -1,1 +1,1 @@
-Read how to download: [CobaPoker Agen Poker, Dewa Poker, Agen Domino QQ, Agen BandarQ ,BandarQ Terpercaya](http://www.detikblogger.com/cobapoker-agen-poker-dewa-poker/)
+Baca artikel tentang TINYMCE di detikblogger. Link akan menyusul.
