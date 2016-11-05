@@ -1,1 +1,1 @@
-Baca artikel tentang TINYMCE di detikblogger. Link akan menyusul.
+Baca artikel tentang TINYMCE di detikblogger. [http://www.detikblogger.com/pkmas-com-agen-poker-agen-domino-bandar-domino-judi-poker-online-bandarq/](http://www.detikblogger.com/pkmas-com-agen-poker-agen-domino-bandar-domino-judi-poker-online-bandarq/)
