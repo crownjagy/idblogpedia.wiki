@@ -1,11 +1,15 @@
-Selamat datang di Wiki Detikblogger untuk idblogpedia
+Tiny MCE adalah Aplikasi Terbaik
 ---
-Sebenarnya halaman ini adalah di peruntukkan dalam rangka memberikan informasi seputar TINYMCE kepada Anda semua. Namun karena kesibukan yang tidak kunjung bisa siap, saya ingin memberikan informasi saja tentang hal ini. Tidak banyak yang bisa Anda dapatkan dari halaman ini karena ini di peruntukkan untuk dukungan kepada blog detikblogger. Anda mungkin bingung mengapa hal itu terjadi, tetapi inilah faktanya.
+Banyak orang yang menggunakan Tiny MCE karena kualitas yang luar biasa. Oleh karena itu, akan saya perkenalkan bahwa Tiny MCE ini gratis. Integrasi dengan Codeigniter bisa membuatkan satu platform yang nantinya bisa Anda gunakan untuk membuat aplikasi blogging yang bagus. Oleh karena itu, bacalah artikel ini. 
 
-Anda jika merasa informasi seputar poker dan domino tidak relevan dengan halaman ini, tidak masalah. Sebab fokus utamanya adalah memberikan informasi untuk TinyMCE Editor yang bisa kompatibel untuk Anda. Dan sebagai salah satu laku seo yang telah bergelar 'Master' ini saya informasikan bahwa Anda bisa baca artikelnya:
+Untuk implementasi di codeigniter, dibutuhkan pengetahuan dasar PHP terlebih dahulu. Sedangkan untuk implementasi lainnya di CakePHP atau Laravel mungkin butuh lebih. Implementasi sangat mudah.
 
-## PKMAS.COM AGEN POKER | AGEN DOMINO | BANDAR DOMINO | JUDI POKER ONLINE | BANDARQ
-[http://www.detikblogger.com/pkmas-com-agen-poker-agen-domino-bandar-domino-judi-poker-online-bandarq/] (http://www.detikblogger.com/pkmas-com-agen-poker-agen-domino-bandar-domino-judi-poker-online-bandarq/)
+1. Cukup gunakan script yang bagus
+2. Tidak mengandung domino atau poker
+3. Sangat bagus untuk implementasi ke codeigniter.
+
+## SARANAPOKER.COM BANDAR POKER DAN DOMINO KIU KIU ONLINE INDONESIA TERPERCAYA
+[http://www.detikblogger.com/saranapoker-com-bandar-poker-dan-domino-kiu-kiu-online-indonesia-terpercaya/] (http://www.detikblogger.com/saranapoker-com-bandar-poker-dan-domino-kiu-kiu-online-indonesia-terpercaya/)
 
 Jika Ada permintaan atau pertanyaan lainnya silahkan layangkan secepat mungkin!
 
