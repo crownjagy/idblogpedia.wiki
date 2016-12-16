@@ -8,8 +8,8 @@ Untuk implementasi di codeigniter, dibutuhkan pengetahuan dasar PHP terlebih dah
 2. Tidak mengandung domino atau poker
 3. Sangat bagus untuk implementasi ke codeigniter.
 
-## SARANAPOKER.COM BANDAR POKER DAN DOMINO KIU KIU ONLINE INDONESIA TERPERCAYA
-[http://www.detikblogger.com/saranapoker-com-bandar-poker-dan-domino-kiu-kiu-online-indonesia-terpercaya/] (http://www.detikblogger.com/saranapoker-com-bandar-poker-dan-domino-kiu-kiu-online-indonesia-terpercaya/)
+## SARANA PELANGI AGEN JUDI DOMINO QQ, BANDAR POKER DAN BANDAR QIU QIU 99 TERPERCAYA SEASIA
+[SARANA PELANGI AGEN JUDI DOMINO QQ, BANDAR POKER DAN BANDAR QIU QIU 99 TERPERCAYA SEASIA](http://www.detikblogger.com/sarana-pelangi-agen-judi-domino-qq-bandar-poker-dan-bandar-qiu-qiu-99-terpercaya-seasia/)
 
 Jika Ada permintaan atau pertanyaan lainnya silahkan layangkan secepat mungkin!
 
