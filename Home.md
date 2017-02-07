@@ -8,8 +8,10 @@ Untuk implementasi di codeigniter, dibutuhkan pengetahuan dasar PHP terlebih dah
 2. Tidak mengandung domino atau poker
 3. Sangat bagus untuk implementasi ke codeigniter.
 
-## SARANA PELANGI AGEN JUDI DOMINO QQ, BANDAR POKER DAN BANDAR QIU QIU 99 TERPERCAYA SEASIA
-[SARANA PELANGI AGEN JUDI DOMINO QQ, BANDAR POKER DAN BANDAR QIU QIU 99 TERPERCAYA SEASIA](http://www.detikblogger.com/sarana-pelangi-agen-judi-domino-qq-bandar-poker-dan-bandar-qiu-qiu-99-terpercaya-seasia/)
-
 Jika Ada permintaan atau pertanyaan lainnya silahkan layangkan secepat mungkin!
+
+## How to Start
+Hal yang diperlukan agar bisa berjalan mulus adalah peningkatan mutu dari aplikasi Tiny.
+[INTERQQ AGEN JUDI DOMINO  QIUQIU99 INDONESIA TERPERCAYA](http://www.satudewa.com/interqq-agen-judi-domino-qiuqiu99-indonesia-terpercaya/)
+
 
