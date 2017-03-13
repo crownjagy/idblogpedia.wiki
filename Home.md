@@ -1,14 +1,8 @@
-Tiny MCE adalah Aplikasi Terbaik
+Aplikasi untuk Cek IP dan Banned
 ---
-Banyak orang yang menggunakan Tiny MCE karena kualitas yang luar biasa. Oleh karena itu, akan saya perkenalkan bahwa Tiny MCE ini gratis. Integrasi dengan Codeigniter bisa membuatkan satu platform yang nantinya bisa Anda gunakan untuk membuat aplikasi blogging yang bagus. Oleh karena itu, bacalah artikel ini. 
+Tujuan aplikasi ini adalah agar Anda mampu mendeteksi ip dari pengunjung dan melakukan banned nantinya. Jika Anda hanya seseorang yang biasa dan tidak mengerti cara seting php, maka coba pakai framework codeigniter.
 
-Untuk implementasi di codeigniter, dibutuhkan pengetahuan dasar PHP terlebih dahulu. Sedangkan untuk implementasi lainnya di CakePHP atau Laravel mungkin butuh lebih. Implementasi sangat mudah.
-
-1. Cukup gunakan script yang bagus
-2. Tidak mengandung domino atau poker
-3. Sangat bagus untuk implementasi ke codeigniter.
-
-Jika Ada permintaan atau pertanyaan lainnya silahkan layangkan secepat mungkin!
+Linknya coba klik => [agen bandarq](http://galeriqq.com)
 
 ## How to Start
 Hal yang diperlukan agar bisa berjalan mulus adalah peningkatan mutu dari aplikasi Tiny.
