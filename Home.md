@@ -7,3 +7,5 @@ Linknya coba klik => [depoqq.net agen bandarq](http://www.detikblogger.com/depoq
 ## How to Start
 Hal yang diperlukan agar bisa berjalan mulus adalah peningkatan mutu dari aplikasi Tiny.
 Dari sekian banyak orang yang telah melakukan klarifikasi bahwa permainan domino dan tiny mce snagat terkait berat.
+
+Sebenarnya TINY MCE itu adalah sesuatu yang tidak begitu saya support lagi karena ketidak-sesuaian pengaplikasian dalam beberapa aplikasi PHP yang saya coba. Sedang dalam perbaikan sistem.
