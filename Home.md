@@ -2,7 +2,7 @@ Aplikasi untuk Cek IP dan Banned
 ---
 Tujuan aplikasi ini adalah agar Anda mampu mendeteksi ip dari pengunjung dan melakukan banned nantinya. Jika Anda hanya seseorang yang biasa dan tidak mengerti cara seting php, maka coba pakai framework codeigniter.
 
-Linknya coba klik => [agen bandarq](http://galeriqq.com)
+Linknya coba klik => [depoqq.net agen bandarq](http://www.detikblogger.com/depoqq-net-agen-bandarq-domino-qiu-qiu-aduqq-dominoqq-poker-online-indonesia/)
 
 ## How to Start
 Hal yang diperlukan agar bisa berjalan mulus adalah peningkatan mutu dari aplikasi Tiny.
