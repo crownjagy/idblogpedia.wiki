@@ -2,9 +2,11 @@ Aplikasi untuk Cek IP dan Banned
 ---
 Tujuan aplikasi ini adalah agar Anda mampu mendeteksi ip dari pengunjung dan melakukan banned nantinya. Jika Anda hanya seseorang yang biasa dan tidak mengerti cara seting php, maka coba pakai framework codeigniter.
 
-Linknya coba klik => [DEPOQQ.NET AGEN BANDARQ DOMINO QIU QIU ADUQQ DOMINOQQ POKER ONLINE INDONESIA](http://www.detikblogger.com/depoqq-net-agen-bandarq-domino-qiu-qiu-aduqq-dominoqq-poker-online-indonesia/)
+## Cerdasqq.com Agen BandarQ Terpercaya dengan Rate Kemenangan Tertinggi
+Cerdasqq adalah situs agen bandarq yang wajib kalian perhitungkan agen ini memberikan pelayanan yang sangat bagus sekali. Dengan modal sedikit, Anda akan bisa merajai games bandarq dan menjadi pemenang sejati. Cobalah permainan yang seru dan menegangkan serta membuat Anda merasakan kemenangan yang besar!
 
-## How to Start
+Coba sekarang juga! Klik http://cerdasqq.com atau klik [bandarq](http://cerdaspoker.com)
+
 Hal yang diperlukan agar bisa berjalan mulus adalah peningkatan mutu dari aplikasi Tiny.
 Dari sekian banyak orang yang telah melakukan klarifikasi bahwa permainan domino dan tiny mce snagat terkait berat.
 
