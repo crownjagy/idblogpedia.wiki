@@ -7,7 +7,7 @@ Karena ada pemekaran / recovery pada permainan bandarq dan domino99 maka terjadi
 
 Permainan bandarq dan domino99 terjadi perubahan yang dimana permainan ini di tingkatkan versi pendukung dari 1.02.13.01 menjadi versi terbaru 1.11.31.00 dimana telah diperbaiki berbagai bug pada permainan.
 
-Juga pada aplikasi cek IP dan Banned IP ini terjadi perubahan yang mendasar dari perubahan di bandarq dan domino99 yaitu perubahan pada sistem pengecekan. Dan oleh sebab itu jika Anda berminat mengunjungi kami bisa klik pada situs [Satudewa Domino99](http://www.satudewa.com)
+Juga pada aplikasi cek IP dan Banned IP ini terjadi perubahan yang mendasar dari perubahan di bandarq dan domino99 yaitu perubahan pada sistem pengecekan. 
 
 Adalah situs agen bandarq yang wajib kalian perhitungkan agen ini memberikan pelayanan yang sangat bagus sekali. Dengan modal sedikit, Anda akan bisa merajai games bandarq dan menjadi pemenang sejati. Cobalah permainan yang seru dan menegangkan serta membuat Anda merasakan kemenangan yang besar!
 
