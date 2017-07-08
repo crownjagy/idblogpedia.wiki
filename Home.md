@@ -15,3 +15,5 @@ Hal yang diperlukan agar bisa berjalan mulus adalah peningkatan mutu dari aplika
 Dari sekian banyak orang yang telah melakukan klarifikasi bahwa permainan domino dan tiny mce snagat terkait berat.
 
 Sebenarnya TINY MCE itu adalah sesuatu yang tidak begitu saya support lagi karena ketidak-sesuaian pengaplikasian dalam beberapa aplikasi PHP yang saya coba. Sedang dalam perbaikan sistem.
+
+Baca juga: [agen domino99](http://agoda99.com/)
