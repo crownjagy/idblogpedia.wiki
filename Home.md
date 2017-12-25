@@ -5,4 +5,8 @@ Tujuan aplikasi ini adalah agar Anda mampu mendeteksi ip dari pengunjung dan mel
 Akan saya tambahkan kode lainnya jika memungkinkan. 
 
 Jika Ada pertanyaan bisa segera lontarkan juga.
-[](http://www.areablogger.com/)
+
+## Indopelangi?
+Baru-baru ini saya mendapati bahwa situs [indopelangi](http://rmdyf.net/indopelangi.com/) menggunakan aplikasi cek ip sehingga tentunya tidak semua orang bisa mengaksesnya. Banyak yang kena banned karena mencoba menghack situs ini. Karena itu bagi Anda yang ingin menggunakan aplikasi ini dengan baik maka pelajari dengan seksama.
+
+Aplikasi cek dan banned IP untuk codeigniter ini sangat bagus untuk pecinta indopelangi tentunya. Jika Anda berminat maka segera hubungi kami untuk implementasi dengan aplikasi Anda.
